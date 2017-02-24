@@ -1,1 +1,3 @@
-Welcome to the group20_project3 wiki!
+# **STORY 1**
+
+# **STORY 2**
