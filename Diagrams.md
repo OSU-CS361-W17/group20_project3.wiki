@@ -1,5 +1,5 @@
 # Sequence Diagram
-### Alannah Oleson
+### by Alannah Oleson
 ![battleship sequence diagram](http://web.engr.oregonstate.edu/~olesona/cs361/proj3/battleship_sequence.png)
 
 
