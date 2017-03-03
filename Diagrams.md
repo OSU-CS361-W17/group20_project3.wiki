@@ -18,3 +18,7 @@ TODO: upload final, high-quality scan of diagram
 
 
 # Class Diagram 3: Actual Project 3 Structure
+## by Katherine Bajno
+![UML Diagram Actual Structure](http://web.engr.oregonstate.edu/~bajnok/CS361/UML3.PNG)
+###Notes:
+- See above notes for Diagram 2 for reasoning about relationships. Our actual relationships and expected relationships did not differ, just some variables and methods.
