@@ -14,7 +14,7 @@
 
 # Class Diagram 2: Planned Project 3 Structure
 ## by Annie Lei
-![expected structure class diag](http://imgur.com/a/Pvg6x)
+![expected structure class diag](http://i.imgur.com/EKelbwT.jpg)
 ### Notes:
 - There is only ever one instance of ``BattleshipModel`` per run.
 - ``BattleshipModel`` has a compositional, "has-a" relationship with ``Ship`` since the game instance always has ten unique ``Ship``s as attributes (the player's ships and the computer's ships). There is no point in having a ``Ship`` instance that lives outside a game instance (except perhaps for use in automated tests in order to verify that ``Ship``'s default constructor is working as expected).
