@@ -4,7 +4,7 @@
 
 
 # Class Diagram 1: Project 2 Structure
-
+![battleship class diagram](http://web.engr.oregonstate.edu/~farnhamr/CS361/Class_1.jpg)
 
 # Class Diagram 2: Planned Project 3 Structure
 ## by Annie Lei
