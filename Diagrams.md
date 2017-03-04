@@ -5,7 +5,7 @@
 
 # Class Diagram 1: Project 2 Structure
 ## By Rebecca Farnham
-![battleship class diagram](http://web.engr.oregonstate.edu/~farnhamr/CS361/Class_1.jpg)
+![battleship class diagram](http://web.engr.oregonstate.edu/~farnhamr/CS361/UMLClassDiagram_1.jpg)
 ### Notes:
 - There is only one ``BattleshipModel`` per run.
 -``BattleshipModel`` has a compositional relationship with ``Ship`` because the game instance always has ten unique ``Ship``s as attributes. There are not ships being used outside the game instance.
