@@ -4,7 +4,13 @@
 
 
 # Class Diagram 1: Project 2 Structure
+## By Rebecca Farnham
 ![battleship class diagram](http://web.engr.oregonstate.edu/~farnhamr/CS361/Class_1.jpg)
+### Notes:
+-There is only one ``BattleshipModel`` per run.
+-``BattleshipModel`` has a compositional relationship with ``Ship`` because the game instance always has ten unique ``Ship``s as attributes. There are not ships being used outside the game instance.
+- ``BattleshipModel`` has an aggregated relationship with ``Coordinate`` since the game instance maintains five ``ArrayList``s of ``Coordinate``s as well as using new ``Coordinate``s for setting the ship locations. ``Coordinate`` objects are used outside the game instance such as in the ``Ship`` class. 
+- ``Ship`` has an aggregated relationship with ``Coordinate`` since all ships always have two unique ``Coordinate``s as attributes (``start`` and ``end``). As stated above, there are other instances of coordinate, such as ones used in ``BattleshipModel``.
 
 # Class Diagram 2: Planned Project 3 Structure
 ## by Annie Lei
